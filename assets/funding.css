@@ -1,0 +1,61 @@
+/* Global Project World — funding centre, scoped to new funding pages */
+.grant-header{background:var(--navy);color:white;border-bottom:1px solid var(--gold)}
+.grant-header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px;padding:12px 0}
+.grant-brand{font:700 clamp(1rem,2vw,1.22rem) Georgia,serif;white-space:nowrap}
+.grant-header nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:20px;font-size:.9rem}
+.grant-header nav a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--gold-light)}
+.grant-lang{padding:5px 11px;border:1px solid var(--gold);border-radius:5px;color:var(--gold-light)}
+.grant-hero{background:linear-gradient(120deg,var(--navy),var(--navy-light));color:white;padding:clamp(38px,6vw,76px) 0;border-bottom:3px solid var(--gold)}
+.grant-hero h1{font-size:clamp(2rem,5.5vw,3.9rem);max-width:880px;line-height:1.12;overflow-wrap:anywhere}
+.grant-hero p:not(.grant-kicker){max-width:760px;color:#e1e7f0;margin-top:18px}
+.grant-kicker{font-size:.76rem;font-weight:700;letter-spacing:.1em;color:var(--gold-light);margin-bottom:14px}
+.grant-hero .grant-check{font-size:.86rem;color:var(--gold-light)!important}
+.grant-list{padding:32px 0 48px}
+.grant-controls{background:var(--paper);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:24px}
+#grant-filter{display:grid;grid-template-columns:1.6fr repeat(3,1fr);align-items:end;gap:14px}
+#grant-filter label{display:block;font-size:.82rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+#grant-filter input,#grant-filter select{width:100%;min-width:0;border:1px solid #aca99f;background:white;border-radius:7px;padding:10px 11px;font:inherit;color:var(--navy);min-height:46px}
+#grant-filter select:focus-visible{outline:3px solid #b17e32;outline-offset:2px}
+#grant-count{margin-top:10px;font-size:.85rem;color:var(--muted)}
+.grant-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grant-card{background:var(--paper);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);box-shadow:var(--shadow);padding:23px;display:flex;flex-direction:column;min-width:0}
+.grant-card-top,.grant-article-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.grant-program{font-size:.87rem;font-weight:750;color:#805b26}
+.grant-status{padding:4px 9px;border-radius:5px;background:#f5ebd6;color:#694d24;font-size:.75rem;font-weight:700;line-height:1.35}
+.grant-status[data-status=open]{background:#e3f1e8;color:#205733}
+.grant-status[data-status=expired]{background:#eee7e4;color:#65473d}
+.grant-status[data-status=review]{background:#e9edf2;color:#36495f}
+.grant-code{font-size:.76rem;color:var(--muted);font-weight:650;overflow-wrap:anywhere;margin-top:14px}
+.grant-card h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--navy);margin:8px 0 10px}
+.grant-card h2 a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.grant-desc{color:var(--muted);font-size:.94rem;margin-bottom:18px;flex:1}
+.grant-card-facts{border-top:1px solid var(--border);margin:0 0 17px;padding-top:13px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grant-card-facts dt,.grant-fact-grid dt{font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:3px}
+.grant-card-facts dd,.grant-fact-grid dd{margin:0;color:var(--navy);font-weight:700;overflow-wrap:anywhere;font-size:.95rem}
+.grant-detail{border-top:1px solid var(--border);padding-top:13px;color:var(--navy);font-weight:750;display:flex;justify-content:space-between}
+.grant-detail:hover{text-decoration:underline;text-underline-offset:4px}
+.grant-note{font-size:.88rem;color:var(--muted);background:#fff8ea;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:5px;padding:16px 18px;margin:28px 0 0}
+.grant-sources{padding:28px 0 0}.grant-sources h2{font-size:1.6rem}.grant-sources ul{padding-left:20px;margin:13px 0 0;display:flex;flex-wrap:wrap;gap:8px 35px}
+.grant-sources a,.grant-source-list a,.grant-breadcrumb a{color:var(--navy);font-weight:650;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.grant-article{max-width:940px;padding:32px 0 50px}
+.grant-breadcrumb{font-size:.9rem;margin-bottom:23px}
+.grant-article article{background:var(--paper);padding:clamp(22px,5vw,52px);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);box-shadow:var(--shadow)}
+.grant-article-top{font-weight:700;color:#805b26;font-size:.85rem;overflow-wrap:anywhere}
+.grant-article h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.14;margin:20px 0 14px;color:var(--navy)}
+.grant-intro{font-size:1.08rem;color:var(--muted);margin-bottom:25px}
+.grant-fact-grid{margin:0 0 30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grant-fact-grid>div{background:var(--cream);padding:16px;border:1px solid var(--border);border-radius:8px}
+.grant-article h2{font-size:1.5rem;margin:28px 0 10px;color:var(--navy)}
+.grant-article p{line-height:1.7}
+.grant-tip{margin-top:27px;border-left:3px solid var(--gold);padding:15px 17px;background:#f4f0e9;border-radius:5px}
+.grant-tip h2{margin-top:0;font-size:1.3rem}
+.grant-small{color:var(--muted);font-size:.83rem;margin-top:8px}
+.grant-source-list{padding-left:20px;overflow-wrap:anywhere}
+.grant-source-list li{margin-bottom:8px}
+.grant-return{margin-top:20px}
+.grant-footer{background:var(--navy);color:white;padding:25px 0}
+.grant-footer p{font-size:.9rem;color:#e1e7f0;margin-top:6px}
+.grant-footer a{color:var(--gold-light);text-decoration:underline;text-underline-offset:4px}
+[hidden]{display:none!important}
+@media(max-width:850px){#grant-filter{grid-template-columns:repeat(2,minmax(0,1fr))}.grant-header-inner{align-items:flex-start;flex-wrap:wrap}.grant-header nav{justify-content:flex-start;gap:11px 18px}}
+@media(max-width:600px){.grant-grid{grid-template-columns:1fr}.grant-card{padding:18px}.grant-card-facts{grid-template-columns:1fr}.grant-fact-grid{grid-template-columns:1fr}.grant-controls{padding:14px}.grant-sources ul{display:block}.grant-sources li{margin-bottom:8px}}
