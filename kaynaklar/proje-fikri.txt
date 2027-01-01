@@ -1,0 +1,30 @@
+﻿Aslı Sibel Çuhadar
+Fikirden Başvuruya
+Proje tasarımına başlangıç için özgün mini rehber ve çalışma sayfası.
+
+1. İhtiyacı tanımla
+Kurumunuzun hangi somut sorunu çözmek istediğini tek cümleyle yazın. Ardından en az iki kanıt belirleyin: mevcut veri, hedef grup görüşü veya kurum kaydı. Örnek: Öğretmenlerin dijital değerlendirme araçlarını kullanma becerisini geliştirmek. Önce ihtiyaç verisini toplayın; hareketlilik veya eğitim türünü sonra seçin.
+
+2. Çağrı ile eşleştir
+Resmî çağrı metninden amacı, uygun kurumları, ortaklık koşullarını, bütçe türünü ve son başvuru tarihini doğrulayın. Fikrinizi yalnızca fon olduğu için değiştirmeyin. Kurum uygunluğu yoksa başka çağrı seçin.
+
+3. Değişim zincirini kur
+İhtiyaç → hedef → faaliyet → çıktı → sonuç → uzun vadeli etki. Örnek: Beceri açığı → öğretmenlerin kapasitesini artırma → uygulamalı eğitim → ders materyalleri → derslerde kullanım → öğrenme deneyiminde iyileşme. Ölçüm yaklaşımını hedefe bağlayın.
+
+4. Uygulanabilirliği test et
+Sorumlu kişileri, takvimi, gerçekçi maliyetleri ve riskleri belirleyin. Ortakların rollerini yazın. Beklenen sonuçları nasıl izleyeceğinizi ve proje sonrasında çıktıları kimin kullanacağını planlayın.
+
+Çalışma sayfası
+Kurum: __________
+Somut sorun: __________
+Kanıt ve kaynak: __________
+Hedef grup: __________
+Çağrı adı ve resmî bağlantı: __________
+Beklenen değişim: __________
+Faaliyet ve çıktı: __________
+Gösterge ve doğrulama: __________
+Sorumlu ve takvim: __________
+Risk ve önlem: __________
+
+Bu özgün eğitim kaynağı genel bilgilendirme amaçlıdır. Her çağrının güncel resmî koşullarını doğrulayın.
+https://globalprojectword.github.io/

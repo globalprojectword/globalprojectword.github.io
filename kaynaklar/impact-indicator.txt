@@ -1,0 +1,20 @@
+﻿Aslı Sibel Çuhadar
+Impact and Indicator Template
+A practical template linking objectives, outputs and measurement.
+
+Measurement plan
+Objective: __________
+Expected output: __________
+Expected outcome: __________
+Indicator: __________
+Baseline: __________
+Target value: __________
+Data source / method: __________
+Measurement timing: __________
+Responsible person: __________
+
+Example
+Output: 10 teaching materials developed. Outcome: teachers use the materials in classrooms. Indicator: percentage of teachers demonstrating the use of at least one material after three months, through records or observation. Set the target based on baseline data and capacity.
+
+This original educational resource provides general guidance. Verify the current official conditions of each call.
+https://globalprojectword.github.io/

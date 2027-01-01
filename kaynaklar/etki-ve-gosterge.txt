@@ -1,0 +1,20 @@
+﻿Aslı Sibel Çuhadar
+Etki ve Gösterge Taslağı
+Hedef, çıktı ve değişim ölçümünü ilişkilendiren uygulama şablonu.
+
+Ölçüm planı
+Hedef: __________
+Beklenen çıktı: __________
+Beklenen sonuç: __________
+Gösterge: __________
+Başlangıç değeri: __________
+Hedef değer: __________
+Veri kaynağı / yöntem: __________
+Ölçüm zamanı: __________
+Sorumlu: __________
+
+Örnek
+Çıktı: 10 öğretim materyali geliştirilmesi. Sonuç: Öğretmenlerin materyalleri sınıfta kullanması. Gösterge: Eğitimden üç ay sonra en az bir materyali kullandığını kayıt veya gözlem ile gösteren öğretmen oranı. Hedef değer, başlangıç verisine ve kapasiteye göre belirlenir.
+
+Bu özgün eğitim kaynağı genel bilgilendirme amaçlıdır. Her çağrının güncel resmî koşullarını doğrulayın.
+https://globalprojectword.github.io/

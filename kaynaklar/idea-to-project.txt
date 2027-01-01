@@ -1,0 +1,30 @@
+﻿Aslı Sibel Çuhadar
+From Idea to Proposal
+An original mini guide and worksheet for getting started with project design.
+
+1. Define the need
+Write the concrete problem your organisation wants to address in one sentence. Identify at least two sources of evidence: existing data, target-group feedback or organisational records. Example: develop teachers’ skills in digital assessment. Gather evidence first; choose the mobility or training format later.
+
+2. Match the call
+Verify the objectives, eligible organisations, partnership rules, budget type and deadline in the official call. Do not change the idea simply because funding is available. Choose another call if institutional eligibility is missing.
+
+3. Build a change pathway
+Need → objective → activity → output → outcome → long-term impact. Example: skills gap → build teachers’ capacity → practical training → teaching materials → classroom application → better learning experiences. Link measurement to the objective.
+
+4. Test feasibility
+Identify responsibilities, a timeline, realistic costs and risks. Record partners’ roles. Plan how outcomes will be monitored and who will use the outputs after the project.
+
+Worksheet
+Organisation: __________
+Concrete problem: __________
+Evidence and source: __________
+Target group: __________
+Call and official link: __________
+Expected change: __________
+Activity and output: __________
+Indicator and verification: __________
+Responsibility and timeline: __________
+Risk and mitigation: __________
+
+This original educational resource provides general guidance. Verify the current official conditions of each call.
+https://globalprojectword.github.io/
