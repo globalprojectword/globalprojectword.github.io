@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://globalprojectword.github.io/sitemap.xml
